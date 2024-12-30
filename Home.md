@@ -1,5 +1,9 @@
-Welcome to the renewal-reracle wiki!
+# REracle
 
 <br/>
 
-<img  width='50%' src="https://firebasestorage.googleapis.com/v0/b/web-game-5b1b6.appspot.com/o/reracleimage.png?alt=media&token=861a471b-ba61-4637-926a-a41fe3108f4c"/>
+## Members
+
+|           유현욱                |                            
+| ------------------------------- | 
+| ![image](https://github.com/YuHyeonWook/TIL/assets/110236953/8c15475a-7cbb-4428-af4b-361d1d0e04b4)                             
